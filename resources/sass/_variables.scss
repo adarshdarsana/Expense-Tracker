@@ -1,0 +1,16 @@
+// Typography (no external CDN fonts required)
+$font-family-sans-serif: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$font-size-base: 0.9375rem;
+$line-height-base: 1.5;
+
+// Theme colors
+$primary: #4f46e5;
+$success: #16a34a;
+$warning: #d97706;
+$danger: #dc2626;
+$info: #0284c7;
+
+// Cards & Borders
+$border-radius: 0.625rem;
+$border-radius-lg: 0.875rem;
+$card-border-color: rgba(0, 0, 0, 0.08);
